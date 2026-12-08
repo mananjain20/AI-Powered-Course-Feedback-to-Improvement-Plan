@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+dist/
+frontend/dist/
+
+# Environment variables (keep secrets out of Git)
+.env
+.env.local
+.env.*.local
+
+# OS & editor files
+.DS_Store
+*.log
